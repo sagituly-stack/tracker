@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Трекер привычек</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <main class="tracker">
+        <h1>Трекер привычек</h1>
+
+        <section class="schedule" aria-labelledby="schedule-date">
+            <header class="schedule-header">
+                <div class="date-heading" aria-live="polite" aria-atomic="true">
+                    <p id="schedule-weekday"></p>
+                    <h2><time id="schedule-date"></time></h2>
+                </div>
+
+                <nav class="date-controls" aria-label="Выбор дня">
+                    <button id="previous-day" class="arrow" type="button" aria-label="Предыдущий день">‹</button>
+                    <button id="today" type="button">Сегодня</button>
+                    <button id="next-day" class="arrow" type="button" aria-label="Следующий день">›</button>
+                </nav>
+            </header>
+
+            <ol id="schedule-list" class="schedule-list" role="list" aria-label="Расписание дня"></ol>
+        </section>
+    </main>
+</body>
+</html>

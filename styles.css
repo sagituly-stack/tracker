@@ -1,0 +1,134 @@
+:root {
+    color-scheme: light;
+    font-family: system-ui, sans-serif;
+    color: #19233d;
+    background: #f2f5fb;
+    font-synthesis: none;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-width: 0;
+    min-height: 100vh;
+    background: radial-gradient(ellipse at top, #e2eaff, transparent 32rem);
+}
+
+.tracker {
+    max-width: 70rem;
+    margin: 0 auto;
+    padding: clamp(2rem, 6vw, 5rem) clamp(1rem, 5vw, 4rem);
+}
+
+h1 {
+    margin: 0 0 1.5rem;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    line-height: 1.1;
+    letter-spacing: -0.05em;
+}
+
+.schedule {
+    overflow: hidden;
+    border: 1px solid #d9e1f0;
+    border-radius: 1.5rem;
+    background: #fff;
+    box-shadow: 0 1rem 3rem #243b7310;
+}
+
+.schedule-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 2rem;
+    flex-wrap: wrap;
+    padding: clamp(1rem, 4vw, 2rem);
+    color: #fff;
+    background: linear-gradient(115deg, #23376d, #304c98);
+}
+
+.date-heading p {
+    margin: 0 0 0.35rem;
+    color: #dce6ff;
+    font-size: 0.9rem;
+    text-transform: capitalize;
+}
+
+.date-heading h2 {
+    margin: 0;
+    font-size: clamp(1.25rem, 3.5vw, 2rem);
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+}
+
+.date-controls {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.date-controls button {
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    padding: 0.35rem 0.8rem;
+    border: 1px solid #ffffff70;
+    border-radius: 0.65rem;
+    color: #fff;
+    background: #ffffff14;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.date-controls .arrow {
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.date-controls button:hover {
+    background: #ffffff2b;
+}
+
+.date-controls button:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+}
+
+.schedule-list {
+    margin: 0;
+    padding: 0 clamp(1rem, 4vw, 2rem);
+    list-style: none;
+}
+
+.schedule-list li {
+    display: grid;
+    grid-template-columns: 7.25rem minmax(0, 1fr);
+    align-items: baseline;
+    gap: 0.75rem;
+    padding: 0.9rem 0;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
+
+.schedule-list li + li {
+    border-top: 1px solid #e5eaf3;
+}
+
+.schedule-time {
+    color: #354d87;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+@media (max-width: 30rem) {
+    .schedule-list li {
+        grid-template-columns: 5.75rem minmax(0, 1fr);
+        gap: 0.5rem;
+    }
+
+    .schedule-time {
+        font-size: 0.85rem;
+    }
+}
