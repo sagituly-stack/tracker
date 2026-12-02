@@ -90,6 +90,15 @@ h1 {
     background: #ffffff2b;
 }
 
+.date-controls #today {
+    color: #19233d;
+    background: #ffd166;
+}
+
+.date-controls #today:hover {
+    background: #ffba33;
+}
+
 .date-controls button:focus-visible {
     outline: 2px solid #fff;
     outline-offset: 2px;
