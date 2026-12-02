@@ -1,33 +1,9 @@
 :root {
-    color-scheme: light;
-    font-family: system-ui, sans-serif;
     color: #19233d;
-    background: #f2f5fb;
-    font-synthesis: none;
 }
 
 *, *::before, *::after {
     box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    min-width: 0;
-    min-height: 100vh;
-    background: radial-gradient(ellipse at top, #e2eaff, transparent 32rem);
-}
-
-.tracker {
-    max-width: 70rem;
-    margin: 0 auto;
-    padding: clamp(2rem, 6vw, 5rem) clamp(1rem, 5vw, 4rem);
-}
-
-h1 {
-    margin: 0 0 1.5rem;
-    font-size: clamp(2rem, 5vw, 3.5rem);
-    line-height: 1.1;
-    letter-spacing: -0.05em;
 }
 
 .schedule {

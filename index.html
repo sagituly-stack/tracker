@@ -1,15 +1,52 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" class="scheme-light bg-surface-container font-tracker [font-synthesis:none]">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Трекер привычек</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @layer theme, base, components, utilities;
+        @import "tailwindcss/theme.css" layer(theme);
+        @import "tailwindcss/utilities.css" layer(utilities);
+
+        @theme {
+            --color-primary: #6750A4;
+            --color-on-primary: #FFFFFF;
+            --color-primary-hover: #594391;
+            --color-surface-container: #F3EDF7;
+            --color-surface: #FFFBFE;
+            --color-on-surface: #1C1B1F;
+            --color-on-surface-variant: #49454F;
+            --color-outline: #79747E;
+            --color-outline-variant: #CAC4D0;
+            --color-secondary: #FFD166;
+            --color-secondary-hover: #FFBA33;
+            --color-on-secondary: #19233D;
+
+            --font-tracker: system-ui, sans-serif;
+            --text-display: 3.5625rem;
+            --text-headline: clamp(2rem, 5vw, 3.5rem);
+            --text-headline--line-height: 1.1;
+            --text-headline--letter-spacing: -0.05em;
+            --text-title: clamp(1.25rem, 3.5vw, 2rem);
+            --text-title--line-height: 1.2;
+            --text-title--letter-spacing: -0.025em;
+            --text-body: 1rem;
+            --text-body--line-height: 1.45;
+            --text-label: 0.9rem;
+
+            --radius-m3-card: 28px;
+            --radius-m3-control: 12px;
+            --shadow-m3-level-1: 0 1px 2px #0000004D, 0 1px 3px 1px #00000026;
+        }
+    </style>
     <script src="app.js" defer></script>
 </head>
-<body>
-    <main class="tracker">
-        <h1>Трекер привычек</h1>
+<body class="m-0 min-h-screen min-w-0">
+    <main class="mx-auto max-w-[70rem] px-[clamp(1rem,5vw,4rem)] py-[clamp(2rem,6vw,5rem)]">
+        <h1 class="m-0 mb-6 text-headline text-on-surface">Трекер привычек</h1>
 
         <section class="schedule" aria-labelledby="schedule-date">
             <header class="schedule-header">
